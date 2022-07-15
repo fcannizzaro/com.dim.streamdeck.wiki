@@ -1,5 +1,3 @@
-# FAQ
-
 ## Does this profile not appear on first connection ?
 
 ![image](https://user-images.githubusercontent.com/6225939/179300635-b5bd3e0c-bd75-4581-a775-6c862dc6d234.png)
