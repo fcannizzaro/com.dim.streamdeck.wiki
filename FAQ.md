@@ -1,4 +1,4 @@
-# Possible Issues
+# FAQ
 
 ## Does this profile not appear on first connection ?
 
