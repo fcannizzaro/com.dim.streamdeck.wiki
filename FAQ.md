@@ -7,3 +7,9 @@
 > ![image](https://user-images.githubusercontent.com/6225939/179300849-ffb95dc1-8536-4099-8b67-2a64fe04fca6.png)
 
 ***
+
+## There is a related Discord server ?
+
+[Yes](https://discord.gg/evUfsxmGuv)
+
+***
