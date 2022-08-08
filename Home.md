@@ -7,8 +7,6 @@
 ## Installation
 [![](https://github.com/fcannizzaro/com.dim.streamdeck/raw/main/media/download.png?raw=true)](https://apps.elgato.com/plugins/com.dim.streamdeck)
 
-# Available on [beta.destinyitemmanager.com](https://beta.destinyitemmanager.com/)
-
 ## Setup
 
 Go to DIM settings, down to `Elgato Stream Deck` menu
